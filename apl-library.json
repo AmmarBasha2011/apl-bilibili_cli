@@ -1,0 +1,20 @@
+{
+  "name": "bilibili_cli",
+  "package": "bilibili-cli",
+  "version": "1.0.0",
+  "title": "مكتبة bilibili_cli — مكتبة bili_cli للغة APL للغة APL",
+  "description": "مكتبة bili_cli للغة APL. كلمات عربية للغة APL تلف حزمة bili_cli.",
+  "entry": "bilibili_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bilibili-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bilibili_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bilibili_cli"
+}
